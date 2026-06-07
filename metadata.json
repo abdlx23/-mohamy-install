@@ -1,0 +1,5 @@
+{
+  "name": "mohamy pwa install",
+  "description": "A comprehensive web application for lawyers to manage case files, financial income, and view statistics and analysis about their practice. It provides tools for tracking cases, sessions, judgments, and financials, with an AI-powered reporting feature.",
+  "requestFramePermissions": []
+}
