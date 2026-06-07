@@ -43,7 +43,7 @@ const Header: React.FC<HeaderProps> = ({ activeView, onImport, onExport, onInsta
         {canInstall && (
             <button
                 onClick={onInstall}
-                className="p-2 rounded-full text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="p-2 rounded-full text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-orange-500"
                 aria-label="تثبيت التطبيق"
                 title="تثبيت التطبيق على سطح المكتب"
             >
@@ -53,7 +53,7 @@ const Header: React.FC<HeaderProps> = ({ activeView, onImport, onExport, onInsta
         <div className="relative" ref={dropdownRef}>
           <button 
             onClick={() => setIsDataMenuOpen(prev => !prev)} 
-            className="p-2 rounded-full text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="p-2 rounded-full text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-orange-500"
             aria-haspopup="true"
             aria-expanded={isDataMenuOpen}
           >

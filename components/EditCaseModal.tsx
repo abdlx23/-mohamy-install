@@ -121,7 +121,7 @@ const EditCaseModal: React.FC<EditCaseModalProps> = ({ isOpen, onClose, onUpdate
     target.style.height = `${target.scrollHeight}px`;
   };
 
-  const inputStyle = "w-full p-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white";
+  const inputStyle = "w-full p-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500 text-white";
 
   return (
     <div className="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50 p-4">
@@ -219,7 +219,7 @@ const EditCaseModal: React.FC<EditCaseModalProps> = ({ isOpen, onClose, onUpdate
                       type="checkbox"
                       checked={formData.judgment?.isFavorable || false}
                       onChange={handleJudgmentChange}
-                      className="w-4 h-4 text-blue-600 bg-gray-700 border-gray-600 rounded focus:ring-blue-500"
+                      className="w-4 h-4 text-orange-600 bg-gray-700 border-gray-600 rounded focus:ring-orange-500"
                   />
                   <label htmlFor="isFavorable" className="mr-2 text-sm font-medium text-gray-300">الحكم لصالح الموكل</label>
               </div>
@@ -398,7 +398,7 @@ const EditCaseModal: React.FC<EditCaseModalProps> = ({ isOpen, onClose, onUpdate
 
           <div className="flex justify-end pt-4">
             <button type="button" onClick={onClose} className="ml-4 px-4 py-2 bg-gray-600 text-white rounded-md hover:bg-gray-500">إلغاء</button>
-            <button type="submit" className="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700">حفظ التغييرات</button>
+            <button type="submit" className="px-4 py-2 bg-orange-600 text-white rounded-md hover:bg-orange-700">حفظ التغييرات</button>
           </div>
         </form>
       </div>

@@ -9,7 +9,7 @@ interface ExecutionStatusPieChartProps {
 
 const COLORS = {
     [ExecutionStatus.New]: '#6B7280',
-    [ExecutionStatus.InProgress]: '#3B82F6',
+    [ExecutionStatus.InProgress]: '#F97316',
     [ExecutionStatus.Completed]: '#10B981',
     [ExecutionStatus.Suspended]: '#F59E0B',
 };

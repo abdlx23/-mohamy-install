@@ -80,7 +80,7 @@ const Dashboard: React.FC<DashboardProps> = ({ cases, payments, executions }) =>
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
               className={`
-                ${activeTab === tab.id ? 'bg-blue-600 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white'}
+                ${activeTab === tab.id ? 'bg-orange-600 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white'}
                 px-4 py-2 font-medium text-sm rounded-lg transition-colors flex-1 text-center
               `}
               aria-current={activeTab === tab.id ? 'page' : undefined}

@@ -7,7 +7,7 @@ interface CaseTypePieChartProps {
   cases: Case[];
 }
 
-const COLORS = ['#3B82F6', '#10B981', '#F59E0B', '#EF4444', '#8B5CF6'];
+const COLORS = ['#F97316', '#10B981', '#F59E0B', '#EF4444', '#8B5CF6'];
 
 const CaseTypePieChart: React.FC<CaseTypePieChartProps> = ({ cases }) => {
   const data = useMemo(() => {

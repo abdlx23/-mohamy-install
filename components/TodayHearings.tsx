@@ -66,7 +66,7 @@ const TodayHearings: React.FC<TodayHearingsProps> = ({ cases }) => {
     
     if (diffDays === 0) return 'bg-red-500 text-white';
     if (diffDays === 1) return 'bg-yellow-500 text-yellow-100';
-    if (diffDays <= 7) return 'bg-blue-500 text-blue-100';
+    if (diffDays <= 7) return 'bg-orange-500 text-orange-100';
     return 'bg-gray-600 text-gray-200';
   };
   
@@ -134,7 +134,7 @@ const TodayHearings: React.FC<TodayHearingsProps> = ({ cases }) => {
         <div className="flex gap-2 w-full sm:w-auto no-print">
           <button
             onClick={handlePrint}
-            className="flex-1 sm:flex-initial flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2.5 rounded-lg transition-colors font-semibold text-sm shadow-md cursor-pointer"
+            className="flex-1 sm:flex-initial flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-700 text-white px-4 py-2.5 rounded-lg transition-colors font-semibold text-sm shadow-md cursor-pointer"
             title="طباعة جدول الجلسات"
           >
             <PrinterIcon className="h-5 w-5" />

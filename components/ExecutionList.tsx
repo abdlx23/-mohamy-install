@@ -17,7 +17,7 @@ interface ExecutionListProps {
 const getStatusBadgeStyle = (status: string) => {
     switch(status) {
         case ExecutionStatus.New: return 'bg-gray-500 text-gray-100 ring-gray-500';
-        case ExecutionStatus.InProgress: return 'bg-blue-500 text-blue-100 ring-blue-500';
+        case ExecutionStatus.InProgress: return 'bg-orange-500 text-orange-100 ring-orange-500';
         case ExecutionStatus.Completed: return 'bg-green-500 text-green-100 ring-green-500';
         case ExecutionStatus.Suspended: return 'bg-yellow-500 text-yellow-100 ring-yellow-500';
         default: return 'bg-gray-500 text-gray-100 ring-gray-500';
@@ -89,8 +89,8 @@ const ExecutionList: React.FC<ExecutionListProps> = ({ executions, cases, notifi
     setExpandedExecutionId(prev => (prev === executionId ? null : executionId));
   };
   
-  const selectStyle = "w-full p-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white";
-  const inputStyle = "w-full p-2 pr-10 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white";
+  const selectStyle = "w-full p-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500 text-white";
+  const inputStyle = "w-full p-2 pr-10 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500 text-white";
 
   return (
     <>

@@ -42,7 +42,7 @@ const OverviewDashboard: React.FC<OverviewDashboardProps> = ({ stats, cases, pay
     }
     if (line.trim().match(/^\d+\./)) {
         const parts = line.split('. ');
-        return <p key={index} className="mb-2"><strong className="text-blue-400">{parts[0]}.</strong> {parts.slice(1).join('. ')}</p>;
+        return <p key={index} className="mb-2"><strong className="text-orange-400">{parts[0]}.</strong> {parts.slice(1).join('. ')}</p>;
     }
     return <p key={index} className="mb-2">{line}</p>;
   });
@@ -64,7 +64,7 @@ const OverviewDashboard: React.FC<OverviewDashboardProps> = ({ stats, cases, pay
         <button
           onClick={handleGenerateReport}
           disabled={isGenerating}
-          className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg inline-flex items-center transition-colors disabled:opacity-50"
+          className="bg-orange-600 hover:bg-orange-700 text-white font-bold py-2 px-6 rounded-lg inline-flex items-center transition-colors disabled:opacity-50"
         >
           {isGenerating ? <LoaderIcon className="ml-2" /> : <PrinterIcon className="ml-2" />}
           {isGenerating ? 'جاري إنشاء التقرير...' : 'إنشاء تقرير شهري'}
@@ -83,7 +83,7 @@ const OverviewDashboard: React.FC<OverviewDashboardProps> = ({ stats, cases, pay
             <div className="text-gray-300 leading-relaxed report-content">
               {isGenerating ? (
                 <div className="flex flex-col items-center justify-center h-48">
-                  <LoaderIcon className="w-12 h-12 text-blue-400"/>
+                  <LoaderIcon className="w-12 h-12 text-orange-400"/>
                   <p className="mt-4 text-lg">الذكاء الاصطناعي يقوم بتحليل البيانات...</p>
                 </div>
               ) : (

@@ -14,7 +14,7 @@ interface CaseListProps {
 
 const getStatusBadgeStyle = (status: string) => {
     switch(status) {
-        case CaseStatus.Ongoing: return 'bg-blue-500 text-blue-100';
+        case CaseStatus.Ongoing: return 'bg-orange-500 text-orange-100';
         case CaseStatus.Closed: return 'bg-red-500 text-red-100';
         case CaseStatus.Exposure: return 'bg-teal-500 text-teal-100';
         case CaseStatus.Appealed: return 'bg-yellow-500 text-yellow-100';
@@ -201,8 +201,8 @@ const CaseList: React.FC<CaseListProps> = ({ cases, addCase, updateCase, deleteC
     setHearingDateFilter('');
   };
 
-  const selectStyle = "w-full p-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white";
-  const inputStyle = "w-full p-2 pr-10 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white";
+  const selectStyle = "w-full p-2 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500 text-white";
+  const inputStyle = "w-full p-2 pr-10 bg-gray-700 border border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500 text-white";
 
 
   return (
@@ -258,7 +258,7 @@ const CaseList: React.FC<CaseListProps> = ({ cases, addCase, updateCase, deleteC
         <div className="w-full sm:w-auto sm:ml-auto">
            <button
               onClick={() => setIsAddModalOpen(true)}
-              className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg inline-flex items-center transition-colors flex-shrink-0 w-full justify-center"
+              className="bg-orange-600 hover:bg-orange-700 text-white font-bold py-2 px-4 rounded-lg inline-flex items-center transition-colors flex-shrink-0 w-full justify-center"
             >
               <PlusCircleIcon className="ml-2" />
               إضافة قضية
