@@ -53,7 +53,7 @@ export default defineConfig({
         name: "نظام إدارة مكتب المحامي",
         short_name: "مكتب المحامي",
         description: "تطبيق متكامل لإدارة ملفات القضايا، الموكلين، الشؤون المالية والتقارير الذكية.",
-        theme_color: "#111827",
+        theme_color: "#F97316",
         background_color: "#111827",
         display: "standalone",
         scope: "./",
